@@ -1,6 +1,6 @@
 **Welcome to the 4444 wiki!**
 
-As there is no license, the default copy right laws will appear.
+As there is no license, the default copy right laws will apply.
 
 "However, without a license, the default copyright laws apply, meaning that you retain all rights to your source code and no one may reproduce, distribute, or create derivative works from your work."
 
